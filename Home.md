@@ -677,3 +677,17 @@ With the tracking in place, you can log into your Matomo dashboard and start see
 Happy analytics tracking with Matomo and React!
 
 **Sources:** The implementation details and examples above draw from the official Matomo Tracking documentation and the `@datapunt/matomo-tracker-react` package’s own reference materials for accuracy.
+
+
+- [Matomo Developer: API Reference](https://developer.matomo.org/api-reference)
+- [Matomo Developer: Tracking API](https://developer.matomo.org/api-reference/tracking-api)
+- [Matomo Developer: Tracking JavaScript API](https://developer.matomo.org/api-reference/tracking-javascript)
+- [Matomo Developer: SPA Tracking Guide](https://developer.matomo.org/guides/spa-tracking)
+- [Matomo FAQ: Tracking in React Apps](https://matomo.org/faq/new-to-piwik/how-do-i-start-tracking-data-with-matomo-on-websites-that-use-react)
+- [npm: @datapunt/matomo-tracker-react – createInstance() usage](https://www.npmjs.com/package/@datapunt/matomo-tracker-react)
+- [npm: @datapunt/matomo-tracker-react – Track page view example](https://www.npmjs.com/package/@datapunt/matomo-tracker-react)
+- [npm: @datapunt/matomo-tracker-react – Link click tracking](https://www.npmjs.com/package/@datapunt/matomo-tracker-react)
+- [npm: @datapunt/matomo-tracker-react – Optional dependencies & disableCookies](https://www.npmjs.com/package/@datapunt/matomo-tracker-react?activeTab=dependencies)
+- [npm: @datapunt/matomo-tracker-js – Dependents & usage examples](https://www.npmjs.com/package/@datapunt/matomo-tracker-js?activeTab=dependents)
+- [Matomo JavaScript Tracking Guide: Trigger a goal conversion](https://developer.matomo.org/guides/tracking-javascript-guide)
+- [Matomo Developer: Tracking JS – Consent handling](https://developer.matomo.org/api-reference/tracking-javascript)
